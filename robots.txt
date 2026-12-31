@@ -1,0 +1,26 @@
+# AI検索・ユーザーの依頼による閲覧は許可
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# AIの学習用クローラーは拒否
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+Disallow: /
+
+# それ以外（Google・Bingなどの通常検索）は許可
+User-agent: *
+Allow: /
+
+Sitemap: https://hiroogino.github.io/css-tips-news/sitemap.xml
+Sitemap: https://hiroogino.github.io/dev-pulse/sitemap.xml
+Sitemap: https://hiroogino.github.io/ai-practice/sitemap.xml
